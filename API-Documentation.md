@@ -22,8 +22,6 @@ GET /alerts
 
 # 🔐 5. Authentication & Security
 
-## ✍️ حطي:
-```md
 # 🔐 Authentication & Security
 
 The system uses JWT authentication:
