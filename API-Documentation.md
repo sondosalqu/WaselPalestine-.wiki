@@ -22,7 +22,6 @@ GET /alerts
 
 # 🔐 5. Authentication & Security
 
-# 🔐 Authentication & Security
 
 The system uses JWT authentication:
 
